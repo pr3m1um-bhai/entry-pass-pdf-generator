@@ -1,0 +1,4 @@
+fullName,participantId,registrationNumber,batch,department,mobile,tshirtSize,bloodGroup,spouseAttending,parentsAttending,childrenAttending,personalDriver,accommodation,paymentStatus,totalAdmit,photo
+RAHIM UDDIN,QCSC-P24-1001,QCSC-REG24-10001,Batch 2024,Science,01XXXXXXXXX,XL,O+,yes,no,no,no,Not Requested,approved,,QCSC-P24-1001.jpg
+FATEMA AKTER,QCSC-P24-1002,QCSC-REG24-10002,Batch 2024,Arts,01XXXXXXXXX,M,A+,no,yes,yes,no,Requested,verified,,QCSC-P24-1002.jpg
+TANVIR HASAN,QCSC-P24-1003,QCSC-REG24-10003,Batch 2023,Commerce,01XXXXXXXXX,XXL,B-,yes,yes,no,yes,Confirmed,pending,6,QCSC-P24-1003.jpg

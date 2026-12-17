@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f6f8fb;
+  color: #0f172a;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * html2canvas clips glyphs when a line box is tighter than the font's
+ * ascent/descent. Give every text element inside the pass a comfortable
+ * line-height so the exported PDF renders text fully, exactly like the
+ * on-screen preview.
+ */
+.pass-template,
+.pass-template * {
+  line-height: 1.45 !important;
+}
